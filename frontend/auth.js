@@ -200,7 +200,7 @@
       })
       .catch(function () {
         initGoogleSignIn(null);
-        showError('Cannot reach API. Open http://127.0.0.1:8700/login.html via the server.');
+        showError('Cannot reach API. Please check your connection and try again.');
       });
   } else if (googleBtn) {
     googleBtn.onclick = function () {

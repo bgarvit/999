@@ -8,7 +8,13 @@ from pathlib import Path
 BASE_DIR = Path(__file__).resolve().parent.parent
 FRONTEND_DIR = BASE_DIR / "frontend"
 DOCUMENTS_DIR = BASE_DIR / "documents"
-DATA_DIR = BASE_DIR / "data"
+# Use PLAGIFY_DATA_DIR env var for serverless environments (Vercel /tmp)
+# Falls back to local data/ directory for development
+_data_dir = os.getenv("PLAGIFY_DATA_DIR")
+if _data_dir:
+    DATA_DIR = Path(_data_dir)
+else:
+    DATA_DIR = BASE_DIR / "data"
 TEMP_DIR = DATA_DIR / "tmp"
 
 
