@@ -1,7 +1,4 @@
 {
-  "buildCommand": "pip install -r requirements.txt",
-  "devCommand": "python run_server.py",
-  "installCommand": "pip install -r requirements.txt",
   "framework": null,
   "regions": ["iad1"],
   "functions": {
